@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+    
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do App</title>
+    <link rel="stylesheet" href="../static/css/style.css">
+</head>
+<body>
+
+    <h1>To-Do List</h1>
+
+    <!-- Create / Update -->
+    <div>
+        <input type="hidden" id="taskId">
+
+        <label>Title</label><br>
+        <input type="text" id="title"><br><br>
+
+        <label>Description</label><br>
+        <textarea id="description"></textarea><br><br>
+
+        <button onclick="createTask()">Create Task</button>
+        <button onclick="updateTask()">Update Task</button>
+    </div>
+
+    <hr>
+
+    <!-- Get All -->
+    <h2>Tasks</h2>
+    <button onclick="getTasks()">Load Tasks</button>
+
+    <table border="1" cellpadding="8">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Title</th>
+                <th>Description</th>
+                <th>Completed</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody id="taskTable">
+            <!-- JavaScript will insert rows here -->
+        </tbody>
+    </table>
+    <script src="../static/js/app.js"></script>
+</body>
+</html>
